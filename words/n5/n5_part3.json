@@ -1,0 +1,1847 @@
+[
+  {
+    "id": "5002",
+    "word": "朝",
+    "pron": "あさ",
+    "meaning": "아침"
+  },
+  {
+    "id": "5005",
+    "word": "足",
+    "pron": "あし",
+    "meaning": "발"
+  },
+  {
+    "id": "5009",
+    "word": "あちら",
+    "pron": "",
+    "meaning": "저쪽(경어)"
+  },
+  {
+    "id": "500B",
+    "word": "後",
+    "pron": "あと",
+    "meaning": "뒤,다음"
+  },
+  {
+    "id": "500F",
+    "word": "雨",
+    "pron": "あめ",
+    "meaning": "비"
+  },
+  {
+    "id": "5011",
+    "word": "いくつ",
+    "pron": "",
+    "meaning": "몇개"
+  },
+  {
+    "id": "5014",
+    "word": "医者",
+    "pron": "いしゃ",
+    "meaning": "의사"
+  },
+  {
+    "id": "5018",
+    "word": "一週間",
+    "pron": "いっしゅうかん",
+    "meaning": "일주일"
+  },
+  {
+    "id": "501B",
+    "word": "意味",
+    "pron": "いみ",
+    "meaning": "의미"
+  },
+  {
+    "id": "501E",
+    "word": "色",
+    "pron": "いろ",
+    "meaning": "색,색깔"
+  },
+  {
+    "id": "5021",
+    "word": "歌",
+    "pron": "うた",
+    "meaning": "노래"
+  },
+  {
+    "id": "5024",
+    "word": "絵",
+    "pron": "え",
+    "meaning": "그림"
+  },
+  {
+    "id": "5027",
+    "word": "駅",
+    "pron": "えき",
+    "meaning": "역"
+  },
+  {
+    "id": "502A",
+    "word": "お母さん",
+    "pron": "おかあさん",
+    "meaning": "어머니"
+  },
+  {
+    "id": "502D",
+    "word": "お客さん",
+    "pron": "おきゃくさん",
+    "meaning": "손님"
+  },
+  {
+    "id": "5030",
+    "word": "お皿",
+    "pron": "おさら",
+    "meaning": "접시"
+  },
+  {
+    "id": "5033",
+    "word": "お茶",
+    "pron": "おちゃ",
+    "meaning": "차(음료)"
+  },
+  {
+    "id": "5036",
+    "word": "男",
+    "pron": "おとこ",
+    "meaning": "남자,남성"
+  },
+  {
+    "id": "5039",
+    "word": "一昨日",
+    "pron": "おととい",
+    "meaning": "그저께"
+  },
+  {
+    "id": "503C",
+    "word": "お腹",
+    "pron": "おなか",
+    "meaning": "배,복부"
+  },
+  {
+    "id": "503F",
+    "word": "おばあさん",
+    "pron": "",
+    "meaning": "할머니"
+  },
+  {
+    "id": "5042",
+    "word": "お弁当",
+    "pron": "おべんとう",
+    "meaning": "도시락"
+  },
+  {
+    "id": "5045",
+    "word": "女",
+    "pron": "おんな",
+    "meaning": "여자"
+  },
+  {
+    "id": "5048",
+    "word": "外国人",
+    "pron": "がいこくじん",
+    "meaning": "외국인"
+  },
+  {
+    "id": "504B",
+    "word": "階段",
+    "pron": "かいだん",
+    "meaning": "계단"
+  },
+  {
+    "id": "504E",
+    "word": "かぎ",
+    "pron": "",
+    "meaning": "열쇠"
+  },
+  {
+    "id": "5051",
+    "word": "風",
+    "pron": "かぜ",
+    "meaning": "바람"
+  },
+  {
+    "id": "5054",
+    "word": "学校",
+    "pron": "がっこう",
+    "meaning": "학교"
+  },
+  {
+    "id": "5057",
+    "word": "花瓶",
+    "pron": "かびん",
+    "meaning": "화병,꽃병"
+  },
+  {
+    "id": "505A",
+    "word": "川",
+    "pron": "かわ",
+    "meaning": "강"
+  },
+  {
+    "id": "505D",
+    "word": "北",
+    "pron": "きた",
+    "meaning": "북쪽"
+  },
+  {
+    "id": "5060",
+    "word": "切符",
+    "pron": "きっぷ",
+    "meaning": "표"
+  },
+  {
+    "id": "5063",
+    "word": "牛乳",
+    "pron": "ぎゅうにゅう",
+    "meaning": "우유"
+  },
+  {
+    "id": "5066",
+    "word": "兄弟",
+    "pron": "きょうだい",
+    "meaning": "형제"
+  },
+  {
+    "id": "5069",
+    "word": "薬",
+    "pron": "くすり",
+    "meaning": "약"
+  },
+  {
+    "id": "506C",
+    "word": "靴",
+    "pron": "くつ",
+    "meaning": "신발,구두"
+  },
+  {
+    "id": "506F",
+    "word": "車",
+    "pron": "くるま",
+    "meaning": "자동차"
+  },
+  {
+    "id": "5072",
+    "word": "結婚",
+    "pron": "けっこん",
+    "meaning": "결혼"
+  },
+  {
+    "id": "5075",
+    "word": "交番",
+    "pron": "こうばん",
+    "meaning": "파출소"
+  },
+  {
+    "id": "5077",
+    "word": "ここ",
+    "pron": "",
+    "meaning": "여기,이곳"
+  },
+  {
+    "id": "5079",
+    "word": "午前",
+    "pron": "ごぜん",
+    "meaning": "오전"
+  },
+  {
+    "id": "507E",
+    "word": "ご飯",
+    "pron": "ごはん",
+    "meaning": "밥"
+  },
+  {
+    "id": "507F",
+    "word": "これ",
+    "pron": "",
+    "meaning": "이것"
+  },
+  {
+    "id": "5082",
+    "word": "今晩",
+    "pron": "こんばん",
+    "meaning": "오늘 밤"
+  },
+  {
+    "id": "5085",
+    "word": "魚",
+    "pron": "さかな",
+    "meaning": "생선,물고기"
+  },
+  {
+    "id": "5088",
+    "word": "雑誌",
+    "pron": "ざっし",
+    "meaning": "잡지"
+  },
+  {
+    "id": "508B",
+    "word": "時間",
+    "pron": "じかん",
+    "meaning": "시간"
+  },
+  {
+    "id": "508E",
+    "word": "下",
+    "pron": "した",
+    "meaning": "아래"
+  },
+  {
+    "id": "5091",
+    "word": "食堂",
+    "pron": "しょくどう",
+    "meaning": "식당"
+  },
+  {
+    "id": "5094",
+    "word": "背",
+    "pron": "せ",
+    "meaning": "① 등(신체)/② 키, 신장(せい라고도 읽음)"
+  },
+  {
+    "id": "5097",
+    "word": "千",
+    "pron": "せん",
+    "meaning": "천, 1000"
+  },
+  {
+    "id": "509A",
+    "word": "先生",
+    "pron": "せんせい",
+    "meaning": "선생님"
+  },
+  {
+    "id": "509D",
+    "word": "そっち",
+    "pron": "",
+    "meaning": "그쪽"
+  },
+  {
+    "id": "50A0",
+    "word": "空",
+    "pron": "そら",
+    "meaning": "하늘"
+  },
+  {
+    "id": "50A4",
+    "word": "建物",
+    "pron": "たてもの",
+    "meaning": "건물"
+  },
+  {
+    "id": "50A7",
+    "word": "たまご",
+    "pron": "",
+    "meaning": "계란"
+  },
+  {
+    "id": "50AB",
+    "word": "地下鉄",
+    "pron": "ちかてつ",
+    "meaning": "지하철"
+  },
+  {
+    "id": "50AE",
+    "word": "次",
+    "pron": "つぎ",
+    "meaning": "다음"
+  },
+  {
+    "id": "50B1",
+    "word": "手",
+    "pron": "て",
+    "meaning": "손"
+  },
+  {
+    "id": "50B4",
+    "word": "天気",
+    "pron": "てんき",
+    "meaning": "날씨"
+  },
+  {
+    "id": "50B7",
+    "word": "電話",
+    "pron": "でんわ",
+    "meaning": "전화"
+  },
+  {
+    "id": "50BA",
+    "word": "どこ",
+    "pron": "",
+    "meaning": "어디"
+  },
+  {
+    "id": "50BB",
+    "word": "ところ",
+    "pron": "",
+    "meaning": "곳,장소"
+  },
+  {
+    "id": "50C0",
+    "word": "どなた",
+    "pron": "",
+    "meaning": "어느 분"
+  },
+  {
+    "id": "50C1",
+    "word": "となり",
+    "pron": "",
+    "meaning": "옆,이웃"
+  },
+  {
+    "id": "50C4",
+    "word": "鶏肉",
+    "pron": "とりにく",
+    "meaning": "닭고기"
+  },
+  {
+    "id": "50C8",
+    "word": "夏休み",
+    "pron": "なつやすみ",
+    "meaning": "여름 방학,여름 휴가"
+  },
+  {
+    "id": "50CC",
+    "word": "西",
+    "pron": "にし",
+    "meaning": "서쪽"
+  },
+  {
+    "id": "50CF",
+    "word": "庭",
+    "pron": "にわ",
+    "meaning": "정원,뜰"
+  },
+  {
+    "id": "50D2",
+    "word": "灰皿",
+    "pron": "はいざら",
+    "meaning": "재떨이"
+  },
+  {
+    "id": "50D5",
+    "word": "鼻",
+    "pron": "はな",
+    "meaning": "코"
+  },
+  {
+    "id": "50D8",
+    "word": "母",
+    "pron": "はは",
+    "meaning": "어머니"
+  },
+  {
+    "id": "50DB",
+    "word": "晩ご飯",
+    "pron": "ばんごはん",
+    "meaning": "저녁 밥"
+  },
+  {
+    "id": "50DE",
+    "word": "飛行機",
+    "pron": "ひこうき",
+    "meaning": "비행기"
+  },
+  {
+    "id": "50E1",
+    "word": "百点",
+    "pron": "ひゃくてん",
+    "meaning": "100점"
+  },
+  {
+    "id": "50E4",
+    "word": "昼",
+    "pron": "ひる",
+    "meaning": "낮"
+  },
+  {
+    "id": "50E7",
+    "word": "冬",
+    "pron": "ふゆ",
+    "meaning": "겨울"
+  },
+  {
+    "id": "50EA",
+    "word": "方",
+    "pron": "ほう",
+    "meaning": "방향,쪽"
+  },
+  {
+    "id": "50ED",
+    "word": "本",
+    "pron": "ほん",
+    "meaning": "책"
+  },
+  {
+    "id": "50F0",
+    "word": "毎週",
+    "pron": "まいしゅう",
+    "meaning": "매주"
+  },
+  {
+    "id": "50F3",
+    "word": "毎晩",
+    "pron": "まいばん",
+    "meaning": "매일 밤"
+  },
+  {
+    "id": "50F6",
+    "word": "窓",
+    "pron": "まど",
+    "meaning": "창,창문"
+  },
+  {
+    "id": "50F9",
+    "word": "店",
+    "pron": "みせ",
+    "meaning": "가게"
+  },
+  {
+    "id": "50FC",
+    "word": "みなさん",
+    "pron": "",
+    "meaning": "여러분"
+  },
+  {
+    "id": "50FD",
+    "word": "南",
+    "pron": "みなみ",
+    "meaning": "남쪽"
+  },
+  {
+    "id": "5101",
+    "word": "めがね",
+    "pron": "",
+    "meaning": "안경"
+  },
+  {
+    "id": "5104",
+    "word": "問題",
+    "pron": "もんだい",
+    "meaning": "문제"
+  },
+  {
+    "id": "5107",
+    "word": "休み",
+    "pron": "やすみ",
+    "meaning": "휴일,쉬는 시간"
+  },
+  {
+    "id": "510A",
+    "word": "夕飯",
+    "pron": "ゆうはん",
+    "meaning": "저녁밥"
+  },
+  {
+    "id": "510D",
+    "word": "横",
+    "pron": "よこ",
+    "meaning": "옆"
+  },
+  {
+    "id": "5110",
+    "word": "来週",
+    "pron": "らいしゅう",
+    "meaning": "다음 주"
+  },
+  {
+    "id": "5113",
+    "word": "料理",
+    "pron": "りょうり",
+    "meaning": "요리"
+  },
+  {
+    "id": "51A8",
+    "word": "日曜日",
+    "pron": "にちようび",
+    "meaning": "일요일"
+  },
+  {
+    "id": "51A9",
+    "word": "月曜日",
+    "pron": "げつようび",
+    "meaning": "월요일"
+  },
+  {
+    "id": "51AA",
+    "word": "火曜日",
+    "pron": "かようび",
+    "meaning": "화요일"
+  },
+  {
+    "id": "51AB",
+    "word": "水曜日",
+    "pron": "すいようび",
+    "meaning": "수요일"
+  },
+  {
+    "id": "51AC",
+    "word": "木曜日",
+    "pron": "もくようび",
+    "meaning": "목요일"
+  },
+  {
+    "id": "51AD",
+    "word": "金曜日",
+    "pron": "きんようび",
+    "meaning": "금요일"
+  },
+  {
+    "id": "51AE",
+    "word": "土曜日",
+    "pron": "どようび",
+    "meaning": "토요일"
+  },
+  {
+    "id": "51AF",
+    "word": "何曜日",
+    "pron": "なんようび",
+    "meaning": "무슨 요일"
+  },
+  {
+    "id": "51B0",
+    "word": "一杯",
+    "pron": "いっぱい",
+    "meaning": "1잔,1공기"
+  },
+  {
+    "id": "51B1",
+    "word": "二杯",
+    "pron": "にはい",
+    "meaning": "2잔,2공기"
+  },
+  {
+    "id": "51B2",
+    "word": "三杯",
+    "pron": "さんぱい",
+    "meaning": "3잔,3공기"
+  },
+  {
+    "id": "51B3",
+    "word": "四杯",
+    "pron": "よんはい",
+    "meaning": "4잔,4공기"
+  },
+  {
+    "id": "51B4",
+    "word": "五杯",
+    "pron": "ごはい",
+    "meaning": "5잔,5공기"
+  },
+  {
+    "id": "51B5",
+    "word": "六杯",
+    "pron": "ろっぱい",
+    "meaning": "6잔,6공기"
+  },
+  {
+    "id": "51B6",
+    "word": "七杯",
+    "pron": "ななはい",
+    "meaning": "7잔,7공기"
+  },
+  {
+    "id": "51B7",
+    "word": "八杯",
+    "pron": "はっぱい",
+    "meaning": "8잔,8공기"
+  },
+  {
+    "id": "51B8",
+    "word": "九杯",
+    "pron": "きゅうはい",
+    "meaning": "9잔,9공기"
+  },
+  {
+    "id": "51B9",
+    "word": "十杯",
+    "pron": "じゅっぱい/じっぱい",
+    "meaning": "10잔,10공기"
+  },
+  {
+    "id": "51BA",
+    "word": "何杯",
+    "pron": "なんぱい",
+    "meaning": "몇 잔"
+  },
+  {
+    "id": "51BB",
+    "word": "一倍",
+    "pron": "いちばい",
+    "meaning": "1배"
+  },
+  {
+    "id": "51BC",
+    "word": "二倍",
+    "pron": "にばい",
+    "meaning": "2배"
+  },
+  {
+    "id": "51BD",
+    "word": "三倍",
+    "pron": "さんばい",
+    "meaning": "3배"
+  },
+  {
+    "id": "51BE",
+    "word": "四倍",
+    "pron": "よんばい",
+    "meaning": "4배"
+  },
+  {
+    "id": "51BF",
+    "word": "五倍",
+    "pron": "ごばい",
+    "meaning": "5배"
+  },
+  {
+    "id": "51C0",
+    "word": "六倍",
+    "pron": "ろくばい",
+    "meaning": "6배"
+  },
+  {
+    "id": "51C1",
+    "word": "七倍",
+    "pron": "ななばい",
+    "meaning": "7배"
+  },
+  {
+    "id": "51C2",
+    "word": "八倍",
+    "pron": "はちばい",
+    "meaning": "8배"
+  },
+  {
+    "id": "51C3",
+    "word": "九倍",
+    "pron": "きゅうばい",
+    "meaning": "9배"
+  },
+  {
+    "id": "51C4",
+    "word": "十倍",
+    "pron": "じゅうばい",
+    "meaning": "10배"
+  },
+  {
+    "id": "51C5",
+    "word": "何倍",
+    "pron": "なんばい",
+    "meaning": "몇 배"
+  },
+  {
+    "id": "51C6",
+    "word": "一本",
+    "pron": "いっぽん",
+    "meaning": "1자루,1병"
+  },
+  {
+    "id": "51C7",
+    "word": "二本",
+    "pron": "にほん",
+    "meaning": "2자루,2병"
+  },
+  {
+    "id": "51C8",
+    "word": "三本",
+    "pron": "さんぼん",
+    "meaning": "3자루,3병"
+  },
+  {
+    "id": "51C9",
+    "word": "四本",
+    "pron": "よんほん",
+    "meaning": "4자루,4병"
+  },
+  {
+    "id": "51CA",
+    "word": "五本",
+    "pron": "ごほん",
+    "meaning": "5자루,5병"
+  },
+  {
+    "id": "51CB",
+    "word": "六本",
+    "pron": "ろっぽん",
+    "meaning": "6자루,6병"
+  },
+  {
+    "id": "51CC",
+    "word": "七本",
+    "pron": "ななほん",
+    "meaning": "7자루,7병"
+  },
+  {
+    "id": "51CD",
+    "word": "八本",
+    "pron": "はっぽん",
+    "meaning": "8자루,8병"
+  },
+  {
+    "id": "51CE",
+    "word": "九本",
+    "pron": "きゅうほん",
+    "meaning": "9자루,9병"
+  },
+  {
+    "id": "51CF",
+    "word": "十本",
+    "pron": "じゅっぽん/じっぽん",
+    "meaning": "10자루,10병"
+  },
+  {
+    "id": "51D0",
+    "word": "何本",
+    "pron": "なんぼん",
+    "meaning": "몇 자루,몇 병"
+  },
+  {
+    "id": "51D1",
+    "word": "一枚",
+    "pron": "いちまい",
+    "meaning": "1매,1장"
+  },
+  {
+    "id": "51D2",
+    "word": "二枚",
+    "pron": "にまい",
+    "meaning": "2매,2장"
+  },
+  {
+    "id": "51D3",
+    "word": "三枚",
+    "pron": "さんまい",
+    "meaning": "3매,3장"
+  },
+  {
+    "id": "51D4",
+    "word": "四枚",
+    "pron": "よんまい",
+    "meaning": "4매,4장"
+  },
+  {
+    "id": "51D5",
+    "word": "五枚",
+    "pron": "ごまい",
+    "meaning": "5매,5장"
+  },
+  {
+    "id": "51D6",
+    "word": "六枚",
+    "pron": "ろくまい",
+    "meaning": "6매,6장"
+  },
+  {
+    "id": "51D7",
+    "word": "七枚",
+    "pron": "しちまい/ななまい",
+    "meaning": "7매,7장"
+  },
+  {
+    "id": "51D8",
+    "word": "八枚",
+    "pron": "はちまい",
+    "meaning": "8매,8장"
+  },
+  {
+    "id": "51D9",
+    "word": "九枚",
+    "pron": "きゅうまい",
+    "meaning": "9매,9장"
+  },
+  {
+    "id": "51DA",
+    "word": "十枚",
+    "pron": "じゅうまい",
+    "meaning": "10매,10장"
+  },
+  {
+    "id": "51DB",
+    "word": "何枚",
+    "pron": "なんまい",
+    "meaning": "몇 장"
+  },
+  {
+    "id": "51DC",
+    "word": "一人",
+    "pron": "ひとり",
+    "meaning": "1명"
+  },
+  {
+    "id": "51DD",
+    "word": "二人",
+    "pron": "ふたり",
+    "meaning": "2명"
+  },
+  {
+    "id": "51DE",
+    "word": "三人",
+    "pron": "さんにん",
+    "meaning": "3명"
+  },
+  {
+    "id": "51DF",
+    "word": "四人",
+    "pron": "よにん",
+    "meaning": "4명"
+  },
+  {
+    "id": "51E0",
+    "word": "五人",
+    "pron": "ごにん",
+    "meaning": "5명"
+  },
+  {
+    "id": "51E1",
+    "word": "六人",
+    "pron": "ろくにん",
+    "meaning": "6명"
+  },
+  {
+    "id": "51E2",
+    "word": "七人",
+    "pron": "しちにん/ななにん",
+    "meaning": "7명"
+  },
+  {
+    "id": "51E3",
+    "word": "八人",
+    "pron": "はちにん",
+    "meaning": "8명"
+  },
+  {
+    "id": "51E4",
+    "word": "九人",
+    "pron": "きゅうにん/くにん",
+    "meaning": "9명"
+  },
+  {
+    "id": "51E5",
+    "word": "十人",
+    "pron": "じゅうにん",
+    "meaning": "10명"
+  },
+  {
+    "id": "51E6",
+    "word": "何人",
+    "pron": "なんにん",
+    "meaning": "몇 명"
+  },
+  {
+    "id": "51E7",
+    "word": "一匹",
+    "pron": "いっぴき",
+    "meaning": "1마리"
+  },
+  {
+    "id": "51E8",
+    "word": "二匹",
+    "pron": "にひき",
+    "meaning": "2마리"
+  },
+  {
+    "id": "51E9",
+    "word": "三匹",
+    "pron": "さんびき",
+    "meaning": "3마리"
+  },
+  {
+    "id": "51EA",
+    "word": "四匹",
+    "pron": "よんひき",
+    "meaning": "4마리"
+  },
+  {
+    "id": "51EB",
+    "word": "五匹",
+    "pron": "ごひき",
+    "meaning": "5마리"
+  },
+  {
+    "id": "51EC",
+    "word": "六匹",
+    "pron": "ろっぴき",
+    "meaning": "6마리"
+  },
+  {
+    "id": "51ED",
+    "word": "七匹",
+    "pron": "ななひき",
+    "meaning": "7마리"
+  },
+  {
+    "id": "51EE",
+    "word": "八匹",
+    "pron": "はっぴき",
+    "meaning": "8마리"
+  },
+  {
+    "id": "51EF",
+    "word": "九匹",
+    "pron": "きゅうひき",
+    "meaning": "9마리"
+  },
+  {
+    "id": "51F0",
+    "word": "十匹",
+    "pron": "じゅっぴき/じっぴき",
+    "meaning": "10마리"
+  },
+  {
+    "id": "51F1",
+    "word": "何匹",
+    "pron": "なんびき",
+    "meaning": "몇 마리"
+  },
+  {
+    "id": "51F4",
+    "word": "開く",
+    "pron": "あく",
+    "meaning": "열리다",
+    "example": {
+      "ex_sentence": "店は十時に開く",
+      "ex_pron": "みせはじゅうじにあく",
+      "ex_meaning": "가게는 10시에 열린다"
+    }
+  },
+  {
+    "id": "51F7",
+    "word": "あげる",
+    "pron": "",
+    "meaning": "주다",
+    "example": {
+      "ex_sentence": "友だちに花をあげる",
+      "ex_pron": "ともだちにはなをあげる",
+      "ex_meaning": "친구에게 꽃을 주다"
+    }
+  },
+  {
+    "id": "51FA",
+    "word": "洗う",
+    "pron": "あらう",
+    "meaning": "씻다",
+    "example": {
+      "ex_sentence": "ご飯の前に手を洗う",
+      "ex_pron": "ごはんのまえにてをあらう",
+      "ex_meaning": "밥 먹기 전에 손을 씻다"
+    }
+  },
+  {
+    "id": "51FD",
+    "word": "言う",
+    "pron": "いう",
+    "meaning": "말하다",
+    "example": {
+      "ex_sentence": "もう一度名前を言う",
+      "ex_pron": "もういちどなまえをいう",
+      "ex_meaning": "한 번 더 이름을 말하다"
+    }
+  },
+  {
+    "id": "5200",
+    "word": "いる",
+    "pron": "",
+    "meaning": "있다",
+    "example": {
+      "ex_sentence": "庭に猫がいる",
+      "ex_pron": "にわにねこがいる",
+      "ex_meaning": "정원에 고양이가 있다"
+    }
+  },
+  {
+    "id": "5203",
+    "word": "生まれる",
+    "pron": "うまれる",
+    "meaning": "태어나다",
+    "example": {
+      "ex_sentence": "来月子どもが生まれる",
+      "ex_pron": "らいげつこどもがうまれる",
+      "ex_meaning": "다음 달에 아이가 태어난다"
+    }
+  },
+  {
+    "id": "5206",
+    "word": "置く",
+    "pron": "おく",
+    "meaning": "놓다,두다",
+    "example": {
+      "ex_sentence": "テーブルの上にコップを置く",
+      "ex_pron": "テーブルのうえにコップをおく",
+      "ex_meaning": "테이블 위에 컵을 놓다"
+    }
+  },
+  {
+    "id": "5209",
+    "word": "覚える",
+    "pron": "おぼえる",
+    "meaning": "기억하다,외우다",
+    "example": {
+      "ex_sentence": "新しい漢字を覚える",
+      "ex_pron": "あたらしいかんじをおぼえる",
+      "ex_meaning": "새로운 한자를 외우다"
+    }
+  },
+  {
+    "id": "520C",
+    "word": "終わる",
+    "pron": "おわる",
+    "meaning": "끝나다",
+    "example": {
+      "ex_sentence": "仕事は五時に終わる",
+      "ex_pron": "しごとはごじにおわる",
+      "ex_meaning": "일은 5시에 끝난다"
+    }
+  },
+  {
+    "id": "520F",
+    "word": "帰る",
+    "pron": "かえる",
+    "meaning": "돌아가다,돌아오다",
+    "example": {
+      "ex_sentence": "七時に家に帰る",
+      "ex_pron": "しちじにいえにかえる",
+      "ex_meaning": "7시에 집에 돌아가다"
+    }
+  },
+  {
+    "id": "5212",
+    "word": "貸す",
+    "pron": "かす",
+    "meaning": "빌려주다",
+    "example": {
+      "ex_sentence": "友だちに辞書を貸す",
+      "ex_pron": "ともだちにじしょをかす",
+      "ex_meaning": "친구에게 사전을 빌려주다"
+    }
+  },
+  {
+    "id": "5215",
+    "word": "消える",
+    "pron": "きえる",
+    "meaning": "사라지다,꺼지다",
+    "example": {
+      "ex_sentence": "部屋の電気が消える",
+      "ex_pron": "へやのでんきがきえる",
+      "ex_meaning": "방의 불이 꺼지다"
+    }
+  },
+  {
+    "id": "5218",
+    "word": "消す",
+    "pron": "けす",
+    "meaning": "지우다,끄다",
+    "example": {
+      "ex_sentence": "寝る前に電気を消す",
+      "ex_pron": "ねるまえにでんきをけす",
+      "ex_meaning": "자기 전에 불을 끄다"
+    }
+  },
+  {
+    "id": "521B",
+    "word": "咲く",
+    "pron": "さく",
+    "meaning": "(꽃이) 피다",
+    "example": {
+      "ex_sentence": "春に花が咲く",
+      "ex_pron": "はるにはながさく",
+      "ex_meaning": "봄에 꽃이 피다"
+    }
+  },
+  {
+    "id": "521E",
+    "word": "締める",
+    "pron": "しめる",
+    "meaning": "(끈,넥타이를) 매다",
+    "example": {
+      "ex_sentence": "会社に行く前にネクタイを締める",
+      "ex_pron": "かいしゃにいくまえにネクタイをしめる",
+      "ex_meaning": "회사에 가기 전에 넥타이를 매다"
+    }
+  },
+  {
+    "id": "5221",
+    "word": "住む",
+    "pron": "すむ",
+    "meaning": "살다,거주하다",
+    "example": {
+      "ex_sentence": "家族と東京に住む",
+      "ex_pron": "かぞくととうきょうにすむ",
+      "ex_meaning": "가족과 도쿄에 살다"
+    }
+  },
+  {
+    "id": "5224",
+    "word": "出す",
+    "pron": "だす",
+    "meaning": "내다,꺼내다",
+    "example": {
+      "ex_sentence": "かばんから財布を出す",
+      "ex_pron": "かばんからさいふをだす",
+      "ex_meaning": "가방에서 지갑을 꺼내다"
+    }
+  },
+  {
+    "id": "5227",
+    "word": "使う",
+    "pron": "つかう",
+    "meaning": "사용하다",
+    "example": {
+      "ex_sentence": "はしを使う",
+      "ex_pron": "はしをつかう",
+      "ex_meaning": "젓가락을 사용하다"
+    }
+  },
+  {
+    "id": "522A",
+    "word": "出る",
+    "pron": "でる",
+    "meaning": "나오다,나가다",
+    "example": {
+      "ex_sentence": "朝八時に家を出る",
+      "ex_pron": "あさはちじにいえをでる",
+      "ex_meaning": "아침 8시에 집을 나가다"
+    }
+  },
+  {
+    "id": "522D",
+    "word": "習う",
+    "pron": "ならう",
+    "meaning": "배우다",
+    "example": {
+      "ex_sentence": "先生に日本語を習う",
+      "ex_pron": "せんせいににほんごをならう",
+      "ex_meaning": "선생님에게 일본어를 배우다"
+    }
+  },
+  {
+    "id": "5230",
+    "word": "登る",
+    "pron": "のぼる",
+    "meaning": "오르다",
+    "example": {
+      "ex_sentence": "友だちと山に登る",
+      "ex_pron": "ともだちとやまにのぼる",
+      "ex_meaning": "친구와 산에 오르다"
+    }
+  },
+  {
+    "id": "5233",
+    "word": "入る",
+    "pron": "はいる",
+    "meaning": "들어가다,들어오다",
+    "example": {
+      "ex_sentence": "教室に入る",
+      "ex_pron": "きょうしつにはいる",
+      "ex_meaning": "교실에 들어가다"
+    }
+  },
+  {
+    "id": "5236",
+    "word": "弾く",
+    "pron": "ひく",
+    "meaning": "연주하다,치다",
+    "example": {
+      "ex_sentence": "姉はギターを弾く",
+      "ex_pron": "あねはギターをひく",
+      "ex_meaning": "누나는 기타를 친다"
+    }
+  },
+  {
+    "id": "5239",
+    "word": "待つ",
+    "pron": "まつ",
+    "meaning": "기다리다",
+    "example": {
+      "ex_sentence": "駅で友だちを待つ",
+      "ex_pron": "えきでともだちをまつ",
+      "ex_meaning": "역에서 친구를 기다리다"
+    }
+  },
+  {
+    "id": "523C",
+    "word": "見る",
+    "pron": "みる",
+    "meaning": "보다",
+    "example": {
+      "ex_sentence": "家でテレビを見る",
+      "ex_pron": "いえでテレビをみる",
+      "ex_meaning": "집에서 텔레비전을 보다"
+    }
+  },
+  {
+    "id": "523F",
+    "word": "休む",
+    "pron": "やすむ",
+    "meaning": "쉬다",
+    "example": {
+      "ex_sentence": "風邪で学校を休む",
+      "ex_pron": "かぜでがっこうをやすむ",
+      "ex_meaning": "감기로 학교를 쉬다"
+    }
+  },
+  {
+    "id": "5242",
+    "word": "分かる",
+    "pron": "わかる",
+    "meaning": "알다,이해하다",
+    "example": {
+      "ex_sentence": "この漢字の意味が分かる",
+      "ex_pron": "このかんじのいみがわかる",
+      "ex_meaning": "이 한자의 의미를 안다"
+    }
+  },
+  {
+    "id": "5245",
+    "word": "明るい",
+    "pron": "あかるい",
+    "meaning": "밝다,명랑하다",
+    "example": {
+      "ex_sentence": "この部屋は明るい",
+      "ex_pron": "このへやはあかるい",
+      "ex_meaning": "이 방은 밝다"
+    }
+  },
+  {
+    "id": "5248",
+    "word": "暑い",
+    "pron": "あつい",
+    "meaning": "덥다",
+    "example": {
+      "ex_sentence": "今年の夏はとても暑い",
+      "ex_pron": "ことしのなつはとてもあつい",
+      "ex_meaning": "올해 여름은 매우 덥다"
+    }
+  },
+  {
+    "id": "524B",
+    "word": "いい/よい",
+    "pron": "",
+    "meaning": "좋다",
+    "example": {
+      "ex_sentence": "今日は天気がいい",
+      "ex_pron": "きょうはてんきがいい",
+      "ex_meaning": "오늘은 날씨가 좋다"
+    }
+  },
+  {
+    "id": "524E",
+    "word": "薄い",
+    "pron": "うすい",
+    "meaning": "얇다",
+    "example": {
+      "ex_sentence": "この本は薄い",
+      "ex_pron": "このほんはうすい",
+      "ex_meaning": "이 책은 얇다"
+    }
+  },
+  {
+    "id": "5251",
+    "word": "多い",
+    "pron": "おおい",
+    "meaning": "많다",
+    "example": {
+      "ex_sentence": "この町は人が多い",
+      "ex_pron": "このまちはひとがおおい",
+      "ex_meaning": "이 마을은 사람이 많다"
+    }
+  },
+  {
+    "id": "5254",
+    "word": "重い",
+    "pron": "おもい",
+    "meaning": "무겁다",
+    "example": {
+      "ex_sentence": "このかばんは重い",
+      "ex_pron": "このかばんはおもい",
+      "ex_meaning": "이 가방은 무겁다"
+    }
+  },
+  {
+    "id": "5257",
+    "word": "軽い",
+    "pron": "かるい",
+    "meaning": "가볍다",
+    "example": {
+      "ex_sentence": "新しいカメラは軽い",
+      "ex_pron": "あたらしいカメラはかるい",
+      "ex_meaning": "새 카메라는 가볍다"
+    }
+  },
+  {
+    "id": "525A",
+    "word": "汚い",
+    "pron": "きたない",
+    "meaning": "더럽다,지저분하다",
+    "example": {
+      "ex_sentence": "弟の部屋は汚い",
+      "ex_pron": "おとうとのへやはきたない",
+      "ex_meaning": "남동생의 방은 지저분하다"
+    }
+  },
+  {
+    "id": "525D",
+    "word": "寒い",
+    "pron": "さむい",
+    "meaning": "춥다",
+    "example": {
+      "ex_sentence": "冬の朝は寒い",
+      "ex_pron": "ふゆのあさはさむい",
+      "ex_meaning": "겨울 아침은 춥다"
+    }
+  },
+  {
+    "id": "5260",
+    "word": "狭い",
+    "pron": "せまい",
+    "meaning": "좁다",
+    "example": {
+      "ex_sentence": "台所が狭い",
+      "ex_pron": "だいどころがせまい",
+      "ex_meaning": "부엌이 좁다"
+    }
+  },
+  {
+    "id": "5263",
+    "word": "小さい",
+    "pron": "ちいさい",
+    "meaning": "작다",
+    "example": {
+      "ex_sentence": "この靴は小さい",
+      "ex_pron": "このくつはちいさい",
+      "ex_meaning": "이 구두는 작다"
+    }
+  },
+  {
+    "id": "5266",
+    "word": "強い",
+    "pron": "つよい",
+    "meaning": "강하다",
+    "example": {
+      "ex_sentence": "今日は風が強い",
+      "ex_pron": "きょうはかぜがつよい",
+      "ex_meaning": "오늘은 바람이 강하다"
+    }
+  },
+  {
+    "id": "5269",
+    "word": "長い",
+    "pron": "ながい",
+    "meaning": "길다",
+    "example": {
+      "ex_sentence": "この川は長い",
+      "ex_pron": "このかわはながい",
+      "ex_meaning": "이 강은 길다"
+    }
+  },
+  {
+    "id": "526C",
+    "word": "広い",
+    "pron": "ひろい",
+    "meaning": "넓다",
+    "example": {
+      "ex_sentence": "学校の図書館は広い",
+      "ex_pron": "がっこうのとしょかんはひろい",
+      "ex_meaning": "학교 도서관은 넓다"
+    }
+  },
+  {
+    "id": "526F",
+    "word": "丸い",
+    "pron": "まるい",
+    "meaning": "둥글다",
+    "example": {
+      "ex_sentence": "丸いテーブルを買う",
+      "ex_pron": "まるいテーブルをかう",
+      "ex_meaning": "둥근 테이블을 사다"
+    }
+  },
+  {
+    "id": "5272",
+    "word": "安い",
+    "pron": "やすい",
+    "meaning": "싸다",
+    "example": {
+      "ex_sentence": "この店は野菜が安い",
+      "ex_pron": "このみせはやさいがやすい",
+      "ex_meaning": "이 가게는 채소가 싸다"
+    }
+  },
+  {
+    "id": "5275",
+    "word": "悪い",
+    "pron": "わるい",
+    "meaning": "나쁘다",
+    "example": {
+      "ex_sentence": "明日は天気が悪い",
+      "ex_pron": "あしたはてんきがわるい",
+      "ex_meaning": "내일은 날씨가 나쁘다"
+    }
+  },
+  {
+    "id": "5279",
+    "word": "大きな",
+    "pron": "おおきな",
+    "meaning": "큰,커다란",
+    "example": {
+      "ex_sentence": "公園に大きな木がある",
+      "ex_pron": "こうえんにおおきなきがある",
+      "ex_meaning": "공원에 큰 나무가 있다"
+    }
+  },
+  {
+    "id": "527A",
+    "word": "同じ",
+    "pron": "おなじ",
+    "meaning": "같은",
+    "example": {
+      "ex_sentence": "姉と同じ学校に行く",
+      "ex_pron": "あねとおなじがっこうにいく",
+      "ex_meaning": "언니와 같은 학교에 가다"
+    }
+  },
+  {
+    "id": "527D",
+    "word": "きれいな",
+    "pron": "",
+    "meaning": "① 예쁜/② 깨끗한",
+    "example": {
+      "ex_sentence": "庭にきれいな花がある",
+      "ex_pron": "にわにきれいなはながある",
+      "ex_meaning": "정원에 예쁜 꽃이 있다"
+    }
+  },
+  {
+    "id": "5281",
+    "word": "上手な",
+    "pron": "じょうずな",
+    "meaning": "능숙한",
+    "example": {
+      "ex_sentence": "歌が上手な人が好きだ",
+      "ex_pron": "うたがじょうずなひとがすきだ",
+      "ex_meaning": "노래를 잘하는 사람을 좋아한다"
+    }
+  },
+  {
+    "id": "5285",
+    "word": "大丈夫な",
+    "pron": "だいじょうぶな",
+    "meaning": "괜찮은,문제없는",
+    "example": {
+      "ex_sentence": "大丈夫な日はいつですか",
+      "ex_pron": "だいじょうぶなひはいつですか",
+      "ex_meaning": "괜찮은 날은 언제입니까?"
+    }
+  },
+  {
+    "id": "5288",
+    "word": "小さな",
+    "pron": "ちいさな",
+    "meaning": "작은",
+    "example": {
+      "ex_sentence": "小さな犬が歩いている",
+      "ex_pron": "ちいさないぬがあるいている",
+      "ex_meaning": "작은 개가 걷고 있다"
+    }
+  },
+  {
+    "id": "528A",
+    "word": "にぎやかな",
+    "pron": "",
+    "meaning": "떠들썩한,번화한",
+    "example": {
+      "ex_sentence": "にぎやかな町に住む",
+      "ex_pron": "にぎやかなまちにすむ",
+      "ex_meaning": "번화한 마을에 살다"
+    }
+  },
+  {
+    "id": "528D",
+    "word": "有名な",
+    "pron": "ゆうめいな",
+    "meaning": "유명한",
+    "example": {
+      "ex_sentence": "ここは有名なレストランだ",
+      "ex_pron": "ここはゆうめいなレストランだ",
+      "ex_meaning": "여기는 유명한 레스토랑이다"
+    }
+  },
+  {
+    "id": "5290",
+    "word": "いっしょに",
+    "pron": "",
+    "meaning": "함께,같이",
+    "example": {
+      "ex_sentence": "いっしょに昼ご飯を食べませんか",
+      "ex_pron": "いっしょにひるごはんをたべませんか",
+      "ex_meaning": "같이 점심밥을 먹지 않겠습니까?"
+    }
+  },
+  {
+    "id": "5293",
+    "word": "すぐ",
+    "pron": "",
+    "meaning": "곧",
+    "example": {
+      "ex_sentence": "母はすぐ帰ります",
+      "ex_pron": "はははすぐかえります",
+      "ex_meaning": "어머니는 곧 돌아옵니다"
+    }
+  },
+  {
+    "id": "5296",
+    "word": "たいへん",
+    "pron": "",
+    "meaning": "매우,대단히",
+    "example": {
+      "ex_sentence": "この本はたいへんおもしろい",
+      "ex_pron": "このほんはたいへんおもしろい",
+      "ex_meaning": "이 책은 매우 재미있다"
+    }
+  },
+  {
+    "id": "5299",
+    "word": "ちょっと",
+    "pron": "",
+    "meaning": "조금,잠깐",
+    "example": {
+      "ex_sentence": "ちょっと待ってください",
+      "ex_pron": "ちょっとまってください",
+      "ex_meaning": "잠깐 기다려 주세요"
+    }
+  },
+  {
+    "id": "529C",
+    "word": "どうぞ",
+    "pron": "",
+    "meaning": "자,어서,부디",
+    "example": {
+      "ex_sentence": "どうぞ入ってください",
+      "ex_pron": "どうぞはいってください",
+      "ex_meaning": "어서 들어오세요"
+    }
+  },
+  {
+    "id": "529F",
+    "word": "とても",
+    "pron": "",
+    "meaning": "매우",
+    "example": {
+      "ex_sentence": "この部屋はとても広い",
+      "ex_pron": "このへやはとてもひろい",
+      "ex_meaning": "이 방은 매우 넓다"
+    }
+  },
+  {
+    "id": "52A2",
+    "word": "まだ",
+    "pron": "",
+    "meaning": "아직",
+    "example": {
+      "ex_sentence": "宿題はまだ終わっていない",
+      "ex_pron": "しゅくだいはまだおわっていない",
+      "ex_meaning": "숙제는 아직 끝나지 않았다"
+    }
+  },
+  {
+    "id": "52A5",
+    "word": "もっと",
+    "pron": "",
+    "meaning": "더욱,더",
+    "example": {
+      "ex_sentence": "もっと安いものはありませんか",
+      "ex_pron": "もっとやすいものはありませんか",
+      "ex_meaning": "더 싼 것은 없습니까?"
+    }
+  },
+  {
+    "id": "52A8",
+    "word": "この",
+    "pron": "",
+    "meaning": "이 <연체사>",
+    "example": {
+      "ex_sentence": "この本は私のです",
+      "ex_pron": "このほんはわたしのです",
+      "ex_meaning": "이 책은 제 것입니다"
+    }
+  },
+  {
+    "id": "52AB",
+    "word": "~くらい/~ぐらい",
+    "pron": "",
+    "meaning": "~정도 <조사>",
+    "example": {
+      "ex_sentence": "毎日一時間ぐらい歩く",
+      "ex_pron": "まいにちいちじかんぐらいあるく",
+      "ex_meaning": "매일 한 시간 정도 걷는다"
+    }
+  },
+  {
+    "id": "52AE",
+    "word": "でも",
+    "pron": "",
+    "meaning": "그렇지만 <접속사>",
+    "example": {
+      "ex_sentence": "この店は高い。でも、おいしい",
+      "ex_pron": "このみせはたかい。でも、おいしい",
+      "ex_meaning": "이 가게는 비싸다. 그렇지만 맛있다"
+    }
+  },
+  {
+    "id": "52AF",
+    "word": "アパート",
+    "pron": "",
+    "meaning": "아파트"
+  },
+  {
+    "id": "52B2",
+    "word": "カメラ",
+    "pron": "",
+    "meaning": "카메라"
+  },
+  {
+    "id": "52B5",
+    "word": "クラス",
+    "pron": "",
+    "meaning": "클래스,반"
+  },
+  {
+    "id": "52B8",
+    "word": "コーヒー",
+    "pron": "",
+    "meaning": "커피"
+  },
+  {
+    "id": "52BB",
+    "word": "シャツ",
+    "pron": "",
+    "meaning": "셔츠"
+  },
+  {
+    "id": "52BE",
+    "word": "ストーブ",
+    "pron": "",
+    "meaning": "스토브,난로"
+  },
+  {
+    "id": "52C1",
+    "word": "ズボン",
+    "pron": "",
+    "meaning": "바지"
+  },
+  {
+    "id": "52C4",
+    "word": "タクシー",
+    "pron": "",
+    "meaning": "택시"
+  },
+  {
+    "id": "52C7",
+    "word": "テスト",
+    "pron": "",
+    "meaning": "테스트,시험"
+  },
+  {
+    "id": "52CA",
+    "word": "ドア",
+    "pron": "",
+    "meaning": "문"
+  },
+  {
+    "id": "52CD",
+    "word": "ネクタイ",
+    "pron": "",
+    "meaning": "넥타이"
+  },
+  {
+    "id": "52D0",
+    "word": "バス",
+    "pron": "",
+    "meaning": "버스"
+  },
+  {
+    "id": "52D3",
+    "word": "ビル",
+    "pron": "",
+    "meaning": "빌딩"
+  },
+  {
+    "id": "52D6",
+    "word": "ポケット",
+    "pron": "",
+    "meaning": "포켓,주머니"
+  },
+  {
+    "id": "52D9",
+    "word": "メートル",
+    "pron": "",
+    "meaning": "미터"
+  },
+  {
+    "id": "52DE",
+    "word": "いただきます",
+    "pron": "",
+    "meaning": "잘 먹겠습니다",
+    "example": {
+      "ex_sentence": "おいしそうですね。いただきます",
+      "ex_pron": "おいしそうですね。いただきます",
+      "ex_meaning": "맛있어 보이네요. 잘 먹겠습니다"
+    }
+  },
+  {
+    "id": "52E1",
+    "word": "おはようございます",
+    "pron": "",
+    "meaning": "안녕하세요 <아침 인사>",
+    "example": {
+      "ex_sentence": "先生、おはようございます",
+      "ex_pron": "せんせい、おはようございます",
+      "ex_meaning": "선생님, 안녕하세요"
+    }
+  },
+  {
+    "id": "52E4",
+    "word": "こちらこそ",
+    "pron": "",
+    "meaning": "저야말로",
+    "example": {
+      "ex_sentence": "こちらこそ、よろしくおねがいします",
+      "ex_pron": "こちらこそ、よろしくおねがいします",
+      "ex_meaning": "저야말로 잘 부탁합니다"
+    }
+  },
+  {
+    "id": "52E7",
+    "word": "こんばんは",
+    "pron": "",
+    "meaning": "안녕하세요 <저녁 인사>",
+    "example": {
+      "ex_sentence": "こんばんは。今夜は寒いですね",
+      "ex_pron": "こんばんは。こんやはさむいですね",
+      "ex_meaning": "안녕하세요. 오늘 밤은 춥네요"
+    }
+  },
+  {
+    "id": "52EA",
+    "word": "すみません",
+    "pron": "",
+    "meaning": "미안합니다",
+    "example": {
+      "ex_sentence": "すみません、時間を間違えました",
+      "ex_pron": "すみません、じかんをまちがえました",
+      "ex_meaning": "미안합니다, 시간을 착각했습니다"
+    }
+  },
+  {
+    "id": "52ED",
+    "word": "はじめまして",
+    "pron": "",
+    "meaning": "처음 뵙겠습니다",
+    "example": {
+      "ex_sentence": "はじめまして。キムです",
+      "ex_pron": "はじめまして。キムです",
+      "ex_meaning": "처음 뵙겠습니다. 김입니다"
+    }
+  }
+]

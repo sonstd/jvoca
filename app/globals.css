@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #eef2f3;
+  --card: #ffffff;
+  --ink: #17252e;
+  --muted: #566872;
+  --line: #d3dce0;
+  --ai: #1d4f7c;
+  --ai-soft: #dfeaf3;
+  --on-ai: #ffffff;
+  --shu: #b83a26;
+  --shu-soft: #f9e4df;
+  --ring: #8b9aa3;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #10191f;
+    --card: #1a262e;
+    --ink: #e6edf0;
+    --muted: #9db0ba;
+    --line: #2e3e48;
+    --ai: #8abde6;
+    --ai-soft: #1f3a50;
+    --on-ai: #0e1c27;
+    --shu: #f08d78;
+    --shu-soft: #472620;
+    --ring: #6d7f8a;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-ai: var(--ai);
+  --color-ai-soft: var(--ai-soft);
+  --color-on-ai: var(--on-ai);
+  --color-shu: var(--shu);
+  --color-shu-soft: var(--shu-soft);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-plex), "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-ja: var(--font-klee), "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+
+@layer base {
+  html {
+    color-scheme: light dark;
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ai);
+    outline-offset: 2px;
+  }
+
+  [lang="ja"] {
+    font-family: var(--font-ja);
+    word-break: normal;
+  }
+}
+
+@layer components {
+  .btn {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+    border: 1px solid var(--line);
+    background: var(--card);
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    transition: border-color 0.15s, background-color 0.15s;
+  }
+
+  .btn:hover:not(:disabled) {
+    border-color: var(--ai);
+  }
+
+  .btn:disabled {
+    opacity: 0.4;
+  }
+
+  .btn-primary {
+    border-color: var(--ai);
+    background: var(--ai);
+    color: var(--on-ai);
+  }
+
+  .btn-danger {
+    border-color: var(--shu);
+    color: var(--shu);
+  }
+
+  .btn-danger:hover:not(:disabled) {
+    border-color: var(--shu);
+    background: var(--shu-soft);
+  }
+
+  /* A leaf of a ring-bound vocabulary notebook, with the next leaves below. */
+  .word-card {
+    position: relative;
+    border-radius: 0.875rem;
+    border: 1px solid var(--line);
+    background: var(--card);
+    box-shadow:
+      0 5px 0 -1px var(--card),
+      0 5px 0 0 var(--line),
+      0 10px 0 -2px var(--card),
+      0 10px 0 -1px var(--line);
+  }
+
+  .word-card::before {
+    content: "";
+    position: absolute;
+    top: 0.875rem;
+    left: 0.875rem;
+    width: 0.875rem;
+    height: 0.875rem;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--paper);
+  }
+
+  .word-card::after {
+    content: "";
+    position: absolute;
+    top: -0.875rem;
+    left: 0.25rem;
+    width: 1.25rem;
+    height: 2rem;
+    border-radius: 50%;
+    border: 3px solid var(--ring);
+    border-bottom-color: transparent;
+    transform: rotate(-24deg);
+  }
+}

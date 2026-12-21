@@ -36,18 +36,54 @@ const SCHEMA = [
   )`,
 ];
 
+/** A database setup problem. The message is safe to show and has no secrets. */
+export class DatabaseSetupError extends Error {}
+
+/** Tolerates spaces and quotes that are easily pasted into a dashboard. */
+function readEnv(...names: string[]) {
+  for (const name of names) {
+    const value = process.env[name]?.trim().replace(/^(["'])(.*)\1$/, "$2");
+    if (value) return value;
+  }
+}
+
+function explain(error: unknown) {
+  const { code, message } = error as { code?: string; message?: string };
+  if (code === "URL_INVALID" || code === "ERR_INVALID_URL") {
+    return "DATABASE_URL 형식이 올바르지 않습니다. libsql://로 시작하는 주소인지 확인해 주세요.";
+  }
+  if (/status 40[13]/.test(message ?? "")) {
+    return "데이터베이스가 접속을 거부했습니다. DATABASE_AUTH_TOKEN이 이 데이터베이스의 읽기/쓰기 토큰인지 확인해 주세요.";
+  }
+  if (/status 404/.test(message ?? "")) {
+    return "데이터베이스를 찾을 수 없습니다. DATABASE_URL 주소를 확인해 주세요.";
+  }
+  return "데이터베이스에 연결하지 못했습니다. 자세한 원인은 서버 로그를 확인해 주세요.";
+}
+
 async function connect(): Promise<Client> {
-  let url = process.env.DATABASE_URL;
+  // The TURSO_* names are the ones Vercel's Turso integration creates.
+  let url = readEnv("DATABASE_URL", "TURSO_DATABASE_URL");
   if (!url) {
+    // Vercel's disk is read-only, so the local file fallback cannot work there.
+    if (process.env.VERCEL) {
+      throw new DatabaseSetupError(
+        "DATABASE_URL 환경 변수가 없습니다. Vercel 프로젝트 설정에 추가한 뒤 다시 배포해 주세요.",
+      );
+    }
     fs.mkdirSync(path.join(process.cwd(), "data"), { recursive: true });
     url = "file:data/app.db";
   }
-  const client = createClient({
-    url,
-    authToken: process.env.DATABASE_AUTH_TOKEN || undefined,
-  });
-  await client.batch(SCHEMA, "write");
-  return client;
+  try {
+    const client = createClient({
+      url,
+      authToken: readEnv("DATABASE_AUTH_TOKEN", "TURSO_AUTH_TOKEN"),
+    });
+    await client.batch(SCHEMA, "write");
+    return client;
+  } catch (error) {
+    throw new DatabaseSetupError(explain(error), { cause: error });
+  }
 }
 
 // Kept on globalThis so dev hot reloads reuse the connection.

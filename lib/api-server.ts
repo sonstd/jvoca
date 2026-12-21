@@ -1,5 +1,6 @@
 import "server-only";
 import { auth } from "@/auth";
+import { DatabaseSetupError } from "./db";
 import { getPartWordIds } from "./words";
 import { isLevel, type Level } from "./types";
 
@@ -28,10 +29,11 @@ export async function respond(handler: (userId: string) => Promise<unknown>) {
       return Response.json({ message: error.message }, { status: error.status });
     }
     console.error(error);
-    return Response.json(
-      { message: "서버에서 문제가 발생했습니다." },
-      { status: 500 },
-    );
+    const message =
+      error instanceof DatabaseSetupError
+        ? error.message
+        : "서버에서 문제가 발생했습니다.";
+    return Response.json({ message }, { status: 500 });
   }
 }
 

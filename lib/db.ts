@@ -28,6 +28,7 @@ const SCHEMA = [
   `CREATE UNIQUE INDEX IF NOT EXISTS tests_one_in_progress
     ON tests (user_id, level, part) WHERE completed_at IS NULL`,
   `CREATE INDEX IF NOT EXISTS tests_by_level ON tests (user_id, level)`,
+  `CREATE TABLE IF NOT EXISTS app_meta (key TEXT PRIMARY KEY)`,
   `CREATE TABLE IF NOT EXISTS test_answers (
     test_id TEXT NOT NULL,
     word_id TEXT NOT NULL,
@@ -35,6 +36,32 @@ const SCHEMA = [
     PRIMARY KEY (test_id, word_id)
   )`,
 ];
+
+/** One-time data changes, each applied once and in a single transaction. */
+const MIGRATIONS: Record<string, string> = {
+  // Rounds used to be counted per level. Renumber them per part, keeping order.
+  rounds_per_part: `
+    UPDATE tests SET round = renumbered.round
+    FROM (
+      SELECT id, ROW_NUMBER() OVER (
+        PARTITION BY user_id, level, part ORDER BY round
+      ) AS round
+      FROM tests
+    ) AS renumbered
+    WHERE tests.id = renumbered.id`,
+};
+
+async function migrate(client: Client) {
+  for (const [key, sql] of Object.entries(MIGRATIONS)) {
+    await client.batch(
+      [
+        `${sql} AND NOT EXISTS (SELECT 1 FROM app_meta WHERE key = '${key}')`,
+        `INSERT INTO app_meta (key) VALUES ('${key}') ON CONFLICT DO NOTHING`,
+      ],
+      "write",
+    );
+  }
+}
 
 /** A database setup problem. The message is safe to show and has no secrets. */
 export class DatabaseSetupError extends Error {}
@@ -80,6 +107,7 @@ async function connect(): Promise<Client> {
       authToken: readEnv("DATABASE_AUTH_TOKEN", "TURSO_AUTH_TOKEN"),
     });
     await client.batch(SCHEMA, "write");
+    await migrate(client);
     return client;
   } catch (error) {
     throw new DatabaseSetupError(explain(error), { cause: error });

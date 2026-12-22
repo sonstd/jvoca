@@ -152,16 +152,18 @@ async function toSession(row: Row): Promise<TestSession> {
   };
 }
 
-/** Newest activity first. */
+/** Newest activity first; all parts of the level when part is omitted. */
 export async function listTests(
   userId: string,
   level: Level,
+  part?: number,
 ): Promise<TestRecord[]> {
   const db = await getDb();
   const { rows } = await db.execute({
     sql: `${SELECT_TEST} WHERE t.user_id = ? AND t.level = ?
+          ${part === undefined ? "" : "AND t.part = ?"}
           ORDER BY COALESCE(t.completed_at, t.updated_at) DESC, t.round DESC`,
-    args: [userId, level],
+    args: part === undefined ? [userId, level] : [userId, level, part],
   });
   return rows.map(toRecord);
 }
@@ -175,7 +177,7 @@ export async function getTest(userId: string, id: string) {
   return rows[0] ? toSession(rows[0]) : null;
 }
 
-/** Resumes the part's unfinished test, or starts the level's next round. */
+/** Resumes the part's unfinished test, or starts the part's next round. */
 export async function openTest(key: PartKey): Promise<TestSession> {
   const { userId, level, part } = key;
   const db = await getDb();
@@ -194,7 +196,7 @@ export async function openTest(key: PartKey): Promise<TestSession> {
     await db.execute({
       sql: `INSERT INTO tests (id, user_id, level, part, round, word_ids, updated_at)
             SELECT ?, ?, ?, ?, COALESCE(MAX(round), 0) + 1, ?, ?
-            FROM tests WHERE user_id = ? AND level = ?
+            FROM tests WHERE user_id = ? AND level = ? AND part = ?
             ON CONFLICT DO NOTHING`,
       args: [
         randomUUID(),
@@ -205,6 +207,7 @@ export async function openTest(key: PartKey): Promise<TestSession> {
         Date.now(),
         userId,
         level,
+        part,
       ],
     });
     row = await findInProgress();

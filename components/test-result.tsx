@@ -21,8 +21,8 @@ export function TestResult({ id }: { id: string }) {
   return (
     <>
       <RunnerHeader
-        backHref={`/records/${level}`}
-        backLabel={`${level.toUpperCase()} 테스트 기록`}
+        backHref={`/records/${level}/${part}`}
+        backLabel={`${level.toUpperCase()} Part ${part} 테스트 기록`}
         title={`${level.toUpperCase()} Part ${part} · ${round}회차 결과`}
       />
       {completedAt === null ? (
@@ -54,7 +54,7 @@ export function TestResult({ id }: { id: string }) {
                   복습하기
                 </Link>
               )}
-              <Link href={`/records/${level}`} className="btn">
+              <Link href={`/records/${level}/${part}`} className="btn">
                 테스트 기록 보기
               </Link>
             </div>

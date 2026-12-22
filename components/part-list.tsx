@@ -38,7 +38,19 @@ export function StudyParts({ level, parts }: Props) {
   );
 }
 
-export function TestParts({ level, parts }: Props) {
+export function TestParts(props: Props) {
+  return <TestRecordParts {...props} base="test" />;
+}
+
+export function RecordParts(props: Props) {
+  return <TestRecordParts {...props} base="records" />;
+}
+
+function TestRecordParts({
+  level,
+  parts,
+  base,
+}: Props & { base: "test" | "records" }) {
   const records = useResource<TestRecord[]>("GET", `/api/records?level=${level}`);
   if (records.error) {
     return <LoadError message={records.error} onRetry={records.retry} />;
@@ -51,8 +63,10 @@ export function TestParts({ level, parts }: Props) {
         // Records are sorted newest first.
         const own = records.data!.filter((record) => record.part === part);
         const record = own.find((r) => r.completedAt === null) ?? own[0];
-        let status = "시작 전";
-        if (record) {
+        let status = base === "test" ? "시작 전" : "기록 없음";
+        if (record && base === "records") {
+          status = `기록 ${own.length}개`;
+        } else if (record) {
           status =
             record.completedAt === null
               ? `${record.known + record.unknown}단어까지 진행`
@@ -61,7 +75,7 @@ export function TestParts({ level, parts }: Props) {
         return (
           <PartTile
             key={part}
-            href={`/test/${level}/${part}`}
+            href={`/${base}/${level}/${part}`}
             part={part}
             total={total}
             status={status}

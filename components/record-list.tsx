@@ -2,14 +2,31 @@
 
 import Link from "next/link";
 import { ConfirmButton } from "./confirm-button";
+import { RunnerHeader } from "./runner-header";
 import { ScoreBar, ScoreCounts } from "./score-bar";
 import { LoadError, Loading } from "./status";
 import { request, useResource } from "@/lib/api-client";
 import { formatDateTime, percent } from "@/lib/format";
 import type { Level, TestRecord } from "@/lib/types";
 
-export function RecordList({ level }: { level: Level }) {
-  const records = useResource<TestRecord[]>("GET", `/api/records?level=${level}`);
+export function RecordList({ level, part }: { level: Level; part: number }) {
+  return (
+    <>
+      <RunnerHeader
+        backHref={`/records/${level}`}
+        backLabel={`${level.toUpperCase()} 파트 선택`}
+        title={`${level.toUpperCase()} Part ${part} 테스트 기록`}
+      />
+      <Records level={level} part={part} />
+    </>
+  );
+}
+
+function Records({ level, part }: { level: Level; part: number }) {
+  const records = useResource<TestRecord[]>(
+    "GET",
+    `/api/records?level=${level}&part=${part}`,
+  );
 
   if (records.error) {
     return <LoadError message={records.error} onRetry={records.retry} />;
@@ -19,8 +36,8 @@ export function RecordList({ level }: { level: Level }) {
   if (list.length === 0) {
     return (
       <div className="py-24 text-center">
-        <p>아직 {level.toUpperCase()} 테스트 기록이 없습니다.</p>
-        <Link href={`/test/${level}`} className="btn btn-primary mt-4">
+        <p>아직 이 파트의 테스트 기록이 없습니다.</p>
+        <Link href={`/test/${level}/${part}`} className="btn btn-primary mt-4">
           테스트 시작하기
         </Link>
       </div>
@@ -56,9 +73,7 @@ function RecordItem({
   return (
     <li className="rounded-xl border border-line bg-card p-5">
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-        <h2 className="text-lg font-bold">
-          {round}회차 · Part {part}
-        </h2>
+        <h2 className="text-lg font-bold">{round}회차</h2>
         <span
           className={`rounded-md px-2 py-0.5 text-sm font-medium ${
             completed ? "bg-ai-soft text-ai" : "border border-line text-muted"

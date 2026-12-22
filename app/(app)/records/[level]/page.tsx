@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { LevelTabs } from "@/components/level-tabs";
-import { RecordList } from "@/components/record-list";
+import { RecordParts } from "@/components/part-list";
 import { Loading } from "@/components/status";
 import { LEVELS, isLevel } from "@/lib/types";
+import { getParts } from "@/lib/words";
 
 export const metadata: Metadata = { title: "테스트 기록" };
 
@@ -22,7 +23,7 @@ export default function Page({ params }: PageProps<"/records/[level]">) {
           return (
             <>
               <LevelTabs base="records" current={level} />
-              <RecordList level={level} />
+              <RecordParts level={level} parts={getParts(level)} />
             </>
           );
         })}

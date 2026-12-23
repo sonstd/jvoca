@@ -17,7 +17,7 @@ export function Quiz({
   initialAnswers?: Answers;
   onAnswer?: (wordId: string, known: boolean) => void;
   /** Shown once every word has been answered. */
-  children: (known: number) => ReactNode;
+  children: (answers: Answers) => ReactNode;
 }) {
   const [answers, setAnswers] = useState(initialAnswers);
   const [revealed, setRevealed] = useState(false);
@@ -82,7 +82,7 @@ export function Quiz({
           </p>
         </div>
       ) : (
-        children(known)
+        children(answers)
       )}
     </>
   );
